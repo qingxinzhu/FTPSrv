@@ -114,7 +114,7 @@ cd test && sh run_longpath_test.sh # 长路径前缀           7 条
 - 明文 FTP，不加密 —— 只在可信局域网里用；能只读就只读，能用 IP 白名单就用上
 - 仅 IPv4，Windows x64
 
-MIT — 见 [LICENSE](LICENSE)。
+MITNC-1.1 — 见 [LICENSE](LICENSE)。
 
 ---
 
@@ -242,4 +242,4 @@ have **not** been run on real hardware yet. Bug reports are welcome.
 - plain FTP, nothing encrypted — trusted LAN only; prefer read-only and the IP allow list
 - IPv4 only, Windows x64
 
-MIT — see [LICENSE](LICENSE).
+MITNC-1.1 — see [LICENSE](LICENSE).
